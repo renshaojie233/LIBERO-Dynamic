@@ -222,3 +222,22 @@ document.addEventListener('visibilitychange', () => {
     else startVideo(video);
   });
 });
+
+const copyCitation = document.getElementById('copy-citation');
+if (copyCitation && navigator.clipboard?.writeText) {
+  const citation = document.getElementById('paper-bibtex');
+  let resetCopyLabel;
+  copyCitation.hidden = false;
+  copyCitation.addEventListener('click', async () => {
+    clearTimeout(resetCopyLabel);
+    try {
+      await navigator.clipboard.writeText(citation.textContent);
+      copyCitation.textContent = 'Copied';
+    } catch {
+      const selection = window.getSelection();
+      selection.selectAllChildren(citation);
+      copyCitation.textContent = 'Select and copy manually';
+    }
+    resetCopyLabel = setTimeout(() => { copyCitation.textContent = 'Copy BibTeX'; }, 2500);
+  });
+}

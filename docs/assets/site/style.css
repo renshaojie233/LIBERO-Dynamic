@@ -76,3 +76,59 @@
 #task-dialog-video{max-height:70vh;aspect-ratio:1;object-fit:contain}
 @media(max-width:900px){.task-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.task-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.task-card:last-child{grid-column:auto}.task-card-details{padding:10px}.task-card-details h3{font-size:12px}.task-card-meta{font-size:9px}#simulation .category-card{padding:11px 12px}.gallery-toolbar p{font-size:11px;max-width:200px}#task-dialog{padding:14px}}
+
+/* ICLR paper and citation */
+.hero-cinema .venue {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .7em;
+  color: #f0faf9;
+  font-size: clamp(11px, 1vw, 14px);
+  letter-spacing: .15em;
+}
+.venue strong { color: #c2fff2; font-weight: 750; }
+.venue::before, .venue::after {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: #bbddd9;
+}
+#paper-title { max-width: 770px; text-wrap: balance; }
+.paper-authors { margin: 14px 0 20px; color: var(--muted); font-size: 15px; }
+.paper-links { display: flex; flex-wrap: wrap; gap: 12px 24px; font-size: 14px; font-weight: 600; }
+.paper-links a { text-decoration: none; }
+.paper-links a:hover { text-decoration: underline; }
+.citation-block { margin-top: 24px; padding: 18px 22px; background: var(--soft); border-radius: 9px; }
+.citation-head { display: flex; align-items: center; justify-content: space-between; }
+.citation-head h3 { font-size: 15px; }
+.citation-head button {
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--paper);
+  color: var(--accent);
+  border: 1px solid #c5d4d7;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.citation-head button:hover { border-color: var(--accent); }
+.citation-block pre {
+  margin: 14px 0 0;
+  font-size: 13px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 641px) and (max-width: 1040px) {
+  .hero-cinema .cta-row { flex-wrap: wrap; max-width: 605px; margin-inline: auto; }
+  .hero-cinema .cta-row a { white-space: nowrap; }
+  .hero-nav .page-nav { gap: 14px; font-size: 12px; }
+  .hero-nav { padding-inline: 22px; gap: 14px; }
+}
+@media (max-width: 640px) {
+  .hero-cinema .cta-row .primary { grid-column: 1 / -1; }
+  .paper-links { column-gap: 16px; font-size: 13px; }
+  .citation-block { padding: 16px; }
+  .citation-block pre { font-size: 12px; }
+}

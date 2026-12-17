@@ -4,8 +4,11 @@
 
 ### Benchmarking Robotic Manipulation in Dynamic Environments
 
+**Accepted at ICLR 2027**
+
 [![Project Page](https://img.shields.io/badge/Project-Page-2f6f9f)](https://renshaojie233.github.io/LIBERO-Dynamic/)
-[![Paper](https://img.shields.io/badge/Paper-arXiv%3A2610.24579-b31b1b)](https://arxiv.org/abs/2610.24579)
+[![ICLR 2027 · OpenReview](https://img.shields.io/badge/ICLR_2027-OpenReview-19645f)](https://openreview.net/forum?id=6ORcmjnntX)
+[![arXiv](https://img.shields.io/badge/arXiv-2610.24579-b31b1b)](https://arxiv.org/abs/2610.24579)
 [![Benchmark](https://img.shields.io/badge/Benchmark-40_tasks-4b8b6b)](#benchmark)
 [![Episodes](https://img.shields.io/badge/Evaluation-1%2C800_per_configuration-8a5fa8)](#released-results)
 [![License](https://img.shields.io/badge/License-MIT-black)](LICENSE)
@@ -169,7 +172,20 @@ The [project page](https://renshaojie233.github.io/LIBERO-Dynamic/) contains all
 
 ## Citation
 
-The paper citation will be added when the public preprint is available. Please cite the original LIBERO benchmark when using its tasks and assets:
+If you use LIBERO-Dynamic, please cite our [ICLR 2027 paper](https://openreview.net/forum?id=6ORcmjnntX). [Download BibTeX](https://renshaojie233.github.io/LIBERO-Dynamic/libero-dynamic.bib)
+
+```bibtex
+@inproceedings{ren2027liberodynamic,
+  title     = {{LIBERO-Dynamic}: Benchmarking Robotic Manipulation in Dynamic Environments},
+  author    = {Ren, Shaojie and Sun, Jingwen and Liu, Zezhi and Chen, Hongjin
+               and Jin, Xin and Zou, Wei and Chen, Zhibo},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=6ORcmjnntX}
+}
+```
+
+Please also cite the original LIBERO benchmark when using its tasks and assets.
 
 ```bibtex
 @inproceedings{liu2023libero,

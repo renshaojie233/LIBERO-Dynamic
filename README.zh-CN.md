@@ -4,7 +4,9 @@
 
 ### 面向动态环境的机器人操作评测基准
 
-[项目网页](https://renshaojie233.github.io/LIBERO-Dynamic/) · [结果数据](results/) · [正式评测协议](docs/formal_dynamic_eval.md)
+**论文已被 ICLR 2027 录用**
+
+[项目网页](https://renshaojie233.github.io/LIBERO-Dynamic/) · [OpenReview](https://openreview.net/forum?id=6ORcmjnntX) · [arXiv](https://arxiv.org/abs/2610.24579) · [结果数据](results/) · [正式评测协议](docs/formal_dynamic_eval.md)
 
 </div>
 
@@ -66,4 +68,17 @@ python supplementary/data_generation/generate_dynamic_demos.py --help
 
 ## 许可与引用
 
-代码遵循 [MIT License](LICENSE)。论文公开后将在 README 中补充正式引用；使用任务和资产时请同时引用原始 LIBERO 基准。
+代码遵循 [MIT License](LICENSE)。使用 LIBERO-Dynamic 时，请引用我们的 [ICLR 2027 论文](https://openreview.net/forum?id=6ORcmjnntX)。使用原始 LIBERO 的任务和资源时，请同时引用[原始基准](README.md#citation)。
+
+[下载 BibTeX](https://renshaojie233.github.io/LIBERO-Dynamic/libero-dynamic.bib)
+
+```bibtex
+@inproceedings{ren2027liberodynamic,
+  title     = {{LIBERO-Dynamic}: Benchmarking Robotic Manipulation in Dynamic Environments},
+  author    = {Ren, Shaojie and Sun, Jingwen and Liu, Zezhi and Chen, Hongjin
+               and Jin, Xin and Zou, Wei and Chen, Zhibo},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=6ORcmjnntX}
+}
+```
